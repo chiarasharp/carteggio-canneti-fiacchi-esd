@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11092">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21579/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21579/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21580/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21581/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21582/full/800,/0/default.jpg"/>
@@ -72,7 +72,7 @@
     </front>
     <body>
       <div type="transcription">
-        <pb xml:id="DLCL_CF_E11092_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/20986/full/800,/0/default.jpg"/>
+        <pb xml:id="DLCL_CF_E11092_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21580/full/800,/0/default.jpg"/>
         
         <opener>
           <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>
@@ -80,7 +80,7 @@
         
         <p>Con meno di fretta scrivo questa mattina, accusando il fagotto de’ libri capitato in <placeName ref="#DLCL_CF_L0030">Sinigaglia,</placeName> non al <persName ref="#DLCL_CF_PC0996">Signor Loreto Olivieri,</persName> ma da un certo non so chi consegnato al <rs type="person">Maestro di Capella di quel Duomo,</rs> che per buona sorte è mio amico. Mille grazie delle <bibl type="print">Raccolte.</bibl> Quanto alli <bibl type="print">Tassi,</bibl> io ho ricevuto 16. paoli per il <persName ref="#DLCL_CF_PC0015">Signor Pagliarini,</persName> e altrettanto per <persName ref="#DLCL_CF_PC0906">Monsignor Ercolani;</persName> ma per <persName ref="#DLCL_CF_PC1040">Monsignore Torregiani</persName> nulla: e questo medesimo <rs type="person">Monsignore Governatore,</rs> il quale ha ordinato i libri per l’<rs type="person">altro Prelato,</rs> mi dice che, non continuandosi dal <persName ref="#DLCL_CF_PC0986">Buonarrigo</persName> l’edizione, serviranno per due copie del primo Tomo paoli 16. sborsati. Io non sò quanta somma precisamente VPMR abbia rimessa a <placeName ref="#DLCL_CF_L0024">Venezia</placeName> per questi benedetti libri: ne desidero distinta, e precisa notizia. Certo è che, restando interrotta l’edizione, il <persName ref="#DLCL_CF_PC0986">Buonarrigo</persName> è tenuto a restituir la metà dell’e[satto], ch’era per il primo, e 2.° Tomo. Se poi veramente Ella non ha pagato che otto paoli per ciascheduna copia del primo Tomo, io non avrò da ripetere nulla; e solamente mi correrà debito di aggiustar’i conti col <persName ref="#DLCL_CF_PC0015">Signor Pagliarini.</persName> Ella nel fagotto mi mandò molte copie della <bibl type="print">Notificazione</bibl> del suddetto <persName ref="#DLCL_CF_PC0986">Buonarrigo.</persName> Il <persName ref="#DLCL_CF_PC0007">Padre Lettore Collina</persName> mostrerà giudicio, non aprendo bocca sopra l’affare del <rs type="person">medesimo Stampatore,</rs> essendo questi, e non egli in impegno, né comparendovi che in maschera. La malinconica sua apprensione lo fa immaginare che tutto il mondo pensi a questa</p>
         
-        <pb xml:id="DLCL_CF_E11092_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/20986/full/800,/0/default.jpg"/>
+        <pb xml:id="DLCL_CF_E11092_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21581/full/800,/0/default.jpg"/>
         
         <p>faccenda; e s’inganna: onde nulla serve che incomodi veruno per fargli leggere i suoi manifesti. Anzi si guardi da mettersi in veri, e reali guai con tirarsi adosso le risposte. Se può, e vuole far proseguire, o cominciar da capo l’opera in <placeName ref="#DLCL_CF_L0007">Bologna,</placeName> lo faccia saviamente, e senza strepito veruno: quando nò, se la passi con disinvoltura. Io non gliene scrivo, non volendo la prudenza che si diano consigli a chi non li cerca. Se considerasse l’emulazione de’ Fiorentini appoggiati dal <rs type="person">Principe loro</rs> naturale, ad altro penserebbe che a garrire.</p>
         <p>Il suddetto <rs type="person">Padre Lettore</rs> mi scrisse una volta che sapeva dove trovasi il <persName ref="#DLCL_CF_PC0004">Marozzi</persName> e che a suo tempo gli avrebbe dati gagliardi impulsi per farmi soddisfare in tanti libri. Perciò insinuai, e replico a lei che vada rinfrescando la memoria al <rs type="person">Padre Lettore.</rs></p>

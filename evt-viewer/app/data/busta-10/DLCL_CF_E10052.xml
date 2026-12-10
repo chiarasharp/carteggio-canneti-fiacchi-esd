@@ -80,7 +80,7 @@
             
             <p>
                Goderò molto se per la via del <persName ref="#DLCL_CF_PC0015">Signor Pagliarini</persName> riceverò 
-               da <placeName ref="#DLCL_CF_L0023">Foligno</placeName> il <bibl type="manuscript">Manoscritto,</bibl> 
+               da <placeName ref="#DLCL_CF_L0023">Foligno</placeName> il <bibl type="manuscript" ref="#DLCL_CF_BM0008">Manoscritto,</bibl> 
                e il <bibl type="print">Giornale XXV.</bibl> com’ella mi dà grato avviso, del quale distintamente la ringrazio. 
                Iddio voglia che presto si possa poi vedere il <bibl type="print">XXVI</bibl> che sarà chiaro <del rend="overstrike">di</del> indizio 
                della continuazione di così profittevole Opera, ad onta de’ potenti emoli, e particolarmente de’ Gesuiti, che tentavano sopprimerla, 

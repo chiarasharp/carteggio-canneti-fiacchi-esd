@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11116">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21664/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21664/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21665/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21666/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -83,8 +83,9 @@
         <p>Scrivendo al <persName ref="#DLCL_CF_PC0730">Padre Don Angelo,</persName> me lo riverisca ben caramente, e da lui intenda, se in <placeName ref="#DLCL_CF_L0024">Venezia</placeName> può aversi la <bibl type="print">Storia</bibl> del <persName ref="#DLCL_CF_PC0886">Varchi,</persName> e a qual prezzo. Mi incaricò il <persName ref="#DLCL_CF_PC1126">Signor Conte Laderchi</persName> di proccurargliela.</p>
         <p>Al <persName ref="#DLCL_CF_PC0121">Padre Lettore Guiccioli</persName> i miei cordialissimi rispetti. Gli dica che non si è potuto sapere se questo <rs type="person">Governatore</rs> abbia mai scritta alla Legazione l’informazione sopra l’affare del <rs type="person">Contadino di Schiova, e Compagno.</rs> Ora tocca al <rs type="person">Padre Camerlengo</rs> intendere se l’informazione sia venuta, e insistere nel proseguimento della Causa; il che è necessario per reprimer le temerità del <rs type="person">Daziere,</rs> non abbastanza mortificato. Col <rs type="person">Governatore</rs> non si può trattare, per esser una bestia poco ragionevole, da cui tutti si tengono lontani.</p>
         <p>Occorrendomi far consegnare qualchè cosa in fiera di <placeName ref="#DLCL_CF_L0030">Sinigaglia,</placeName> lo prego trovarmi persona, e avvisare a chi si possa colà far capo, fino a qual tempo.</p>
+                <p>Suppongo arrivato, o vicino ad arrivare alla patria il <persName ref="#DLCL_CF_PC1033">Signor Conte Luigi Settecastelli,</persName> sopra cui si scaricheranno tutti i pesi dell’economia, e della direzione della famiglia. Spero che in ciò abbia a fare spiccar’ il suo talento. Resto abbracciandola di tutto cuore.</p>
                 <closer>
-          <dateline>Suppongo arrivato, o vicino ad arrivare alla patria il <persName ref="#DLCL_CF_PC1033">Signor Conte Luigi Settecastelli,</persName> sopra cui si scaricheranno tutti i pesi dell’economia, e della direzione della famiglia. Spero che in ciò abbia a fare spiccar’ il suo talento. Resto abbracciandola di tutto cuore. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-07-03">3. Luglio 1724.</date></dateline>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-07-03">3. Luglio 1724.</date></dateline>
           <salute>DVPMR</salute>
           <salute>Cordialissimo Servo Vostro Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>

@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11126">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21697/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21697/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21698/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21699/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21700/full/800,/0/default.jpg"/>
@@ -9,7 +9,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (...luogo, ...anno)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Forlì, 13 Settembre 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -43,8 +43,8 @@
       <correspDesc>
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-          <date when-iso=""/>
-          <placeName ref="" key=""/>
+          <date when-iso="1724-09-13"/>
+          <placeName ref="#DLCL_CF_L0043" key="DLCL_CF_L0043">Forlì</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
@@ -74,7 +74,7 @@
     <body>
       <div type="transcription">
         <pb xml:id="DLCL_CF_E11126_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21698/full/800,/0/default.jpg"/>
-                <opener>
+        <opener>
           <salute>Amatissimo <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Padre Don Mariangelo</persName></salute>
         </opener>
         <p>Messe Libri</p>
@@ -91,9 +91,14 @@
         <p>-gerlo dietro al <persName ref="#DLCL_CF_PC0336">Padre Franchetti,</persName> o in altra maniera sicura. Ma e della legatura arcisolennissima del <bibl type="print">Lattanzio,</bibl> che si fà?</p>
         <p>Io loderei, che le giunte nel <bibl type="print">Calendario</bibl> si mettessero a lor’ luogo. Abbiam l’esempio di <orgName ref="#DLCL_CF_O0013">Monte Corona,</orgName> dove stanno inseriti gli <bibl type="print">officj</bibl> particolari di ciascheduno Eremo, ma succintamente. Mi pare che io una volta gliene mandai una copia. Ancor’io manderò i pochi officj di <placeName ref="#DLCL_CF_L0043">Forlì.</placeName></p>
         <p>Subito che sarà tempo sereno, manderò i libri da trasmettere a <placeName ref="#DLCL_CF_L0024">Venezia,</placeName> col <bibl type="print">Lirano</bibl> per contrasoma. Stia allegramente. A rivederci. Intanto l’abbraccio di tutto cuore.</p>
-        <p>DVPMR. <placeName ref="#DLCL_CF_PC0824">Forlì</placeName> 13. 7bre 1724.</p>
-        <p>Un caro saluto a <persName ref="#DLCL_CF_PC0824">Frate Ferdinando.</persName> Le tavole serviranno al bisogno.</p>
-                <closer>
+        <closer>
+          <salute>DVPMR.</salute>
+          <dateline><placeName ref="#DLCL_CF_PC0824">Forlì</placeName> <date when-iso="1724-09-13">13. 7bre 1724.</date></dateline>
+        </closer>
+        <postscript>
+          <p>Un caro saluto a <persName ref="#DLCL_CF_PC0824">Frate Ferdinando.</persName> Le tavole serviranno al bisogno.</p>
+        </postscript>
+        <closer>
           <salute>Cordialissimo Servitore Vero Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

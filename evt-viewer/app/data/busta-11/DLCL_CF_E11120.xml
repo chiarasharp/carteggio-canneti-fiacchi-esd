@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11120">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21677/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21677/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21678/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21679/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/22945/full/800,/0/default.jpg"/>
@@ -89,9 +89,11 @@
           <salute>Cordialissimo Servitore Vostro Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>
-        <p>P.S. Ricevo la sua del dì 16. In risposta serva il <persName ref="#DLCL_CF_PC0034">Signor Veratti,</persName> come ci vuole, anco in riguardo dell’amicizia cordiale col <rs type="person">suo Genitore.</rs> Gli dia i libri, e mandi li sei scudi levandogli dal <rs type="person">Padre Camerlengo.</rs> Il <persName ref="#DLCL_CF_PC1041">Martene</persName> prende un granchio. <persName ref="#DLCL_CF_PC0177">Ambrogio</persName> da fanciullo si vestì Monaco;</p>
-        <pb xml:id="DLCL_CF_E11120_C2R_L" n="2 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/22945/full/800,/0/default.jpg"/>
-        <p>e altro non dicono le lettere a chi le intende. Sta dissimulato che altri raccogliesse le lettere; e <persName ref="#DLCL_CF_PC0216">Fontanini</persName> vorrebbe farmi credere ch’ei non ne sapesse nulla.</p>
+        <postscript>
+          <p>P.S. Ricevo la sua del dì 16. In risposta serva il <persName ref="#DLCL_CF_PC0034">Signor Veratti,</persName> come ci vuole, anco in riguardo dell’amicizia cordiale col <rs type="person">suo Genitore.</rs> Gli dia i libri, e mandi li sei scudi levandogli dal <rs type="person">Padre Camerlengo.</rs> Il <persName ref="#DLCL_CF_PC1041">Martene</persName> prende un granchio. <persName ref="#DLCL_CF_PC0177">Ambrogio</persName> da fanciullo si vestì Monaco;</p>
+          <pb xml:id="DLCL_CF_E11120_C2R_L" n="2 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/22945/full/800,/0/default.jpg"/>
+          <p>e altro non dicono le lettere a chi le intende. Sta dissimulato che altri raccogliesse le lettere; e <persName ref="#DLCL_CF_PC0216">Fontanini</persName> vorrebbe farmi credere ch’ei non ne sapesse nulla.</p>
+        </postscript>
       </div>
     </body>
   </text>

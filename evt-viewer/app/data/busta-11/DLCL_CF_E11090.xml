@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11090">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21575/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21575/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21576/full/800,/0/default.jpg"/>
   </facsimile>
   <text type="letter" xml:id="DLCL_CF_E11090">
@@ -69,7 +69,7 @@
     </front>
     <body>
       <div type="transcription">
-        <pb xml:id="DLCL_CF_E11090_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/20984/full/800,/0/default.jpg"/>
+        <pb xml:id="DLCL_CF_E11090_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21576/full/800,/0/default.jpg"/>
         
         <opener>
           <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>

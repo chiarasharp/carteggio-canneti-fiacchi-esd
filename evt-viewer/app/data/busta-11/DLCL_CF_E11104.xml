@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11104">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21621/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21621/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21622/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21623/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -9,7 +9,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (...luogo, ...anno)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Fabriano, 21 Febbraio 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -43,8 +43,8 @@
       <correspDesc>
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-          <date when-iso=""/>
-          <placeName ref="" key=""/>
+          <date when-iso="1724-02-21"/>
+          <placeName ref="#DLCL_CF_L0004" key="DLCL_CF_L0004">Fabriano</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
@@ -81,9 +81,19 @@
         <p>Mi è capitato un Tomo in fogl. di tutte le <bibl type="print">Opere</bibl> di <persName ref="#DLCL_CF_PC1107">Boezio,</persName> della stampa <orgName ref="#DLCL_CF_O0193">Enricpetrina</orgName> di <placeName ref="#DLCL_CF_L0042">Basilea.</placeName> Mi avvisi, se questo tomo è in <orgName ref="#DLCL_CF_O0001">libreria.</orgName> Or che il vento seconda lo spaccio, non si scordi dell’<bibl type="print">Effemeridi Manfrediane</bibl> del <bibl type="print">Lessico Matematico,</bibl> e di simili altri duplicati.</p>
         <p>Quanto più considero il <bibl type="manuscript">Catalogo</bibl> dello <persName ref="#DLCL_CF_PC1103">Smith,</persName> mi comparisce per una frasca, che inviti i Compratori all’acquisto di cotanto rara, scelta, e preziosa raccolta.</p>
         <pb xml:id="DLCL_CF_E11104_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21623/full/800,/0/default.jpg"/>
-        <p>Altro non sovvenendomi da scrivere, mi confermo per sempre. <placeName ref="#DLCL_CF_L0004">Fabriano</placeName> 21. Febbraio 1724.</p>
-        <p>Il <persName ref="#DLCL_CF_PC1033">Signor Conte Settecastelli</persName> mi assicura che sono in viaggio [da] <placeName ref="#DLCL_CF_L0017">Parigi</placeName> a <placeName ref="#DLCL_CF_L0008">Roma</placeName> due copie de primi tre Tomi della nuova <bibl type="print">Raccolta</bibl> del <persName ref="#DLCL_CF_PC1041">Martene,</persName> una delle quali è p[er] me. Vengono di vanguardia. All’arrivo mi converrà sborsare cento lire di <placeName ref="#DLCL_CF_L0037">Francia</placeName> per l’associazione, con obbligo poi di pagarne altre 50., quando si avrà il restante delli nove Tomi. Subito, che a <placeName ref="#DLCL_CF_L0008">Roma</placeName> sarà giunta la nuova edizione in tre Tomi in fogl. degli <bibl type="print">Anecdoti</bibl> del <persName ref="#DLCL_CF_PC0129">Mabillon,</persName> e dello <bibl type="print">Scipicilegio Dacheriano,</bibl> vi sarà pur da pagar la seconda metà dell’associazione. Veda caro <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Padre Don Mariangelo,</persName> se ho bisogno di danaro. Il <persName ref="#DLCL_CF_PC1055">Signore Abate Fontanini</persName> fa’ le maraviglie di tante mie spese private, e di tanto amore a <orgName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">cotesta Libreria.</orgName></p>
-                <closer>
+        <p>Altro non sovvenendomi da scrivere, mi confermo per sempre.</p>
+        
+        <closer>
+          <dateline><placeName ref="#DLCL_CF_L0004">Fabriano</placeName> <date when-iso="1724-02-21">21. Febbraio 1724.</date></dateline>
+          <salute>DVPMR</salute>
+        </closer>
+
+        <postscript>
+          <p>Il <persName ref="#DLCL_CF_PC1033">Signor Conte Settecastelli</persName> mi assicura che sono in viaggio [da] <placeName ref="#DLCL_CF_L0017">Parigi</placeName> a <placeName ref="#DLCL_CF_L0008">Roma</placeName> due copie de primi tre Tomi della nuova <bibl type="print">Raccolta</bibl> del <persName ref="#DLCL_CF_PC1041">Martene,</persName> una delle quali è p[er] me. Vengono di vanguardia. All’arrivo mi converrà sborsare cento lire di <placeName ref="#DLCL_CF_L0037">Francia</placeName> per l’associazione, con obbligo poi di pagarne altre 50., quando si avrà il restante delli nove Tomi. Subito, che a <placeName ref="#DLCL_CF_L0008">Roma</placeName> sarà giunta la nuova edizione in tre Tomi in fogl. degli <bibl type="print">Anecdoti</bibl> del <persName ref="#DLCL_CF_PC0129">Mabillon,</persName> e dello <bibl type="print">Scipicilegio Dacheriano,</bibl> vi sarà pur da pagar la seconda metà dell’associazione. Veda caro <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Padre Don Mariangelo,</persName> se ho bisogno di danaro. Il <persName ref="#DLCL_CF_PC1055">Signore Abate Fontanini</persName> fa’ le maraviglie di tante mie spese private, e di tanto amore a <orgName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">cotesta Libreria.</orgName></p>        
+        </postscript>
+        
+        
+        <closer>
           <salute>Cordialissimo Servitore Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

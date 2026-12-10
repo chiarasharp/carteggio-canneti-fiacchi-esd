@@ -276,6 +276,7 @@
    <xi:include href="busta-11/DLCL_CF_E11067.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11068.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11069.xml"/>
+   <xi:include href="busta-11/DLCL_CF_E11069bis.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11070.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11071.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11072.xml"/>
@@ -317,9 +318,11 @@
    <xi:include href="busta-11/DLCL_CF_E11108.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11109.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11110.xml"/>
+   <xi:include href="busta-11/DLCL_CF_E11110bis.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11111.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11112.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11113.xml"/>
+   <xi:include href="busta-11/DLCL_CF_E11113bis.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11114.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11115.xml"/>
    <xi:include href="busta-11/DLCL_CF_E11116.xml"/>

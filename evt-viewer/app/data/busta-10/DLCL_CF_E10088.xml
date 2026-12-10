@@ -41,7 +41,7 @@
          <correspDesc>
             <correspAction type="sent">
                <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-               <date when-iso="1718-10-07"/>
+               <date when-iso="1718-10-04"/>
                <placeName ref="#DLCL_CF_L0028" key="DLCL_CF_L0028">Perugia</placeName>
             </correspAction>
             <correspAction type="received">
@@ -152,7 +152,7 @@
             <closer>
                <salute>Resto con abbracciarla di tutto cuore.</salute>
                <salute>DVPMR.</salute>
-               <dateline><placeName ref="#DLCL_CF_L0028">Perugia</placeName> <date when-iso="1718-10-07">4 Ottobre 1718</date></dateline>
+               <dateline><placeName ref="#DLCL_CF_L0028">Perugia</placeName> <date when-iso="1718-10-04">4 Ottobre 1718</date></dateline>
                <salute>Cordialissimo Servitore e Affettuosissimo Padre nel Signore</salute> 
                <signed><persName ref="#DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
             </closer>

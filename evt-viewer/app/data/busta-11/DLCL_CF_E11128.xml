@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11128">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21703/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21703/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21704/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21705/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21706/full/800,/0/default.jpg"/>
@@ -88,8 +88,8 @@
         <p>Il <bibl type="print">Sant’Atanasio</bibl> è una grande rarità. Vostra Paternità veda quel, che ne scrivono i <rs type="person">Giornalisti,</rs> ove trattano del <persName ref="#DLCL_CF_L0006">Persona.</persName> Si leghi in pelle rossa, con oro sul corpo, e altrove, come si usa nelle legature alla franzese. Raccomando usar diligenza per levar le macchie, se è possibile, a detto libro, e a quelli del <bibl type="print">Lirano.</bibl></p>
         <p>La stampa della Collezione del <bibl type="print">Martene</bibl> non è fina, ma non è indegna, come quella degli <bibl type="print">Analetti,</bibl> e dello <bibl type="print">Spicilegio.</bibl> Si può tollerare. Il <persName ref="#DLCL_CF_PC1136">Montalant</persName> è la vergogna della nazione: così ha detto in <placeName ref="#DLCL_CF_L0008">Roma</placeName> un <rs type="person">Gentiluomo</rs> del <persName ref="#DLCL_CF_PC1137">Cardinale Polignac</persName> all’<persName ref="#DLCL_CF_PC1156">Andreoli,</persName> il quale si arrossisce nel distribuire agli Associati le copie.</p>
         <p>A <persName ref="#DLCL_CF_PC0313">Paolino</persName> dica che sia diligente; e aspetto legato il tomo di <placeName ref="#DLCL_CF_L0150">Trento.</placeName></p>
+                <p>Crederei che indiscreto non fosse il prezzo di tre scudi per il primo Tomo della <bibl type="print">Roma Subterranea,</bibl> e di due scudi per il 2.° dell’<bibl type="print">Ughelli.</bibl> Contien l’uno e l’altro materie, che stanno bene ancora separati. Mi confermo sempre più, e di cuore.</p>
                 <closer>
-          <salute>Crederei che indiscreto non fosse il prezzo di tre scudi per il primo Tomo della <bibl type="print">Roma Subterranea,</bibl> e di due scudi per il 2.° dell’<bibl type="print">Ughelli.</bibl> Contien l’uno e l’altro materie, che stanno bene ancora separati. Mi confermo sempre più, e di cuore.</salute>
           <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-09-18">18. 7bre 1724.</date></dateline>
           <salute>DVPMR</salute>
           <salute>Cordialissimo Servitore Affezionatissimo Vero</salute>

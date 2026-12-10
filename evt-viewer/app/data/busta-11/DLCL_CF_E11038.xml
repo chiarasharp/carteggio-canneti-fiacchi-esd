@@ -72,11 +72,6 @@
           <salute><persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Padre D. Mariangelo</persName> Amatissimo,</salute>
         </opener>
         
-        <p>
-          [Veda ne’ due <bibl type="print">Libretti de’ Santi di Pollonia, e di Moravia,</bibl> se vi è officio o menzione de’ Santi nostri <persName ref="#DLCL_CF_PC0949">Giusto,</persName> e <persName ref="#DLCL_CF_PC0950">Barnaba.</persName>
-          Stimoli il <persName ref="#DLCL_CF_PC0193">Reverendissimo Amigoni</persName> a mandare costà certi libri per me, in particolare le <bibl type="print">Opere</bibl> di <persName ref="#DLCL_CF_PC0941">Bacone da Verulamio.</persName>
-          Farò pagar il danaro richiesto.] 
-        </p>
         
         <p>
         
@@ -104,14 +99,7 @@
           <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> mi favorisce destinarmi i suoi favori nelle stampe delle <bibl type="print">Lezioni</bibl> in 12. di <persName ref="#DLCL_CF_PC0227">San Pier Damiano,</persName> e di <persName ref="#DLCL_CF_PC0974">San A[nsel]mo Abate;</persName> e mi accenna essere uscite le <bibl type="print">seconde lezioni</bibl> ritoccate del nostro <persName ref="#DLCL_CF_PC0364">Santo Isidoro,</persName> con <bibl type="print">quelle del 3.° Notturno,</bibl> non pensando però di farmele venir’ alle mani.
           Mi figuro ch’Ella pensi non doversene servire i Monaci, come né pur si servono di quelle di <persName ref="#DLCL_CF_PC0974">Santo Anselmo A[r]civescovo</persName> inserite nel Corpo del <bibl type="print">Breviario Romano</bibl> non meno che in quello del <bibl type="print">Monastico.</bibl>
           Intendo.
-          <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> riflette che abbracciandosi le nuove lezioni, converrebbe che noi tralasciassimo l’antifona O Doctor, nell’Offi
-        </p>
-        <p>
-          [[…] prè tassata paoli 18. in un baratto.
-          A lei rimetto l’arbitrio..]
-        </p>
-        <pb n="2 - Recto" xml:id="DLCL_CF_E11038_C2R_L" facs="https://www.cdc.classense.ra.it/iiif/2/21431/full/800,/0/default.jpg"/>
-        <p>
+          <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> riflette che abbracciandosi le nuove lezioni, converrebbe che noi tralasciassimo l’antifona O Doctor, nell’Offi[cio]
           e il Credo nella Messa prescritti, e conceduti negli Officj antichi, a parte vaganti fuor dell’Ordinario del Tempo.
         </p>
         <p>
@@ -121,7 +109,18 @@
           Secon[do] tal dottrina spagnuola, in <orgName ref="#DLCL_CF_O0031">Sant’Andrea</orgName> doverebbe farsi rito di doppio magg[i]ore l’officio del <rs type="person" ref="#DLCL_CF_PC0937">Santo,</rs> ch’è nella <orgName ref="#DLCL_CF_O0158">Chiesa di Ravenna</orgName> doppio minore.
           Tu[tto] il di più diasi nella consuetudine già introdotta, e da non esamina[re] non però mai da stendersi, o alzarsi.
           Coteste medesime Monache sono immediatamente soggette all’Ordinario, e del Corpo della Chiesa <orgName ref="#DLCL_CF_O0158">Ravenna</orgName>te
-        </p><p>
+        </p>
+        <p>
+          [[…] prè tassata paoli 18. in un baratto.
+          A lei rimetto l’arbitrio..]
+        </p>
+        <pb n="2 - Recto" xml:id="DLCL_CF_E11038_C2R_L" facs="https://www.cdc.classense.ra.it/iiif/2/21431/full/800,/0/default.jpg"/>
+        <p>
+          [Veda ne’ due <bibl type="print">Libretti de’ Santi di Pollonia, e di Moravia,</bibl> se vi è officio o menzione de’ Santi nostri <persName ref="#DLCL_CF_PC0949">Giusto,</persName> e <persName ref="#DLCL_CF_PC0950">Barnaba.</persName>
+          Stimoli il <persName ref="#DLCL_CF_PC0193">Reverendissimo Amigoni</persName> a mandare costà certi libri per me, in particolare le <bibl type="print">Opere</bibl> di <persName ref="#DLCL_CF_PC0941">Bacone da Verulamio.</persName>
+          Farò pagar il danaro richiesto.] 
+        </p>
+        <p>
           onde sono tenute far tutti gli Officj di essa Chiesa nella maniera, che li fanno i Preti secolari, aggiungendovi tutti anco gli officj dell’Ordine <bibl type="print">Monastico.</bibl>
           Così fanno le <rs type="person">Monache Cistercensi</rs> di <orgName ref="#DLCL_CF_O0169">Santa Giuliana</orgName> di <placeName ref="#DLCL_CF_L0028">Perugia,</placeName> le quali da qualche tempo in quà hanno ancor lasciato il proprio <bibl type="print">Breviario,</bibl> e usano il <bibl type="print">Romano,</bibl> con un libro a parte, ove sono stampati gli officj dell’Ordine Cistercense addattati al rito <bibl type="print">Romano.</bibl>
         </p>

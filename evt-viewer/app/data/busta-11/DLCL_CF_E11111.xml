@@ -1,15 +1,12 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11111">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21645/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21645/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21646/full/800,/0/default.jpg"/>
-    <graphic n="1v" url=""/>
-    <graphic n="2r" url=""/>
-    <graphic n="2v" url=""/>
   </facsimile>
   <text type="letter" xml:id="DLCL_CF_E11111">
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (...luogo, ...anno)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Fabriano, 10 Aprile 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -43,8 +40,8 @@
       <correspDesc>
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-          <date when-iso=""/>
-          <placeName ref="" key=""/>
+          <date when-iso="1724-04-10"/>
+          <placeName ref="#DLCL_CF_L0004" key="DLCL_CF_L0004">Fabriano</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
@@ -74,6 +71,7 @@
     </front>
     <body>
       <div type="transcription">
+
         <pb xml:id="DLCL_CF_E11111_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21646/full/800,/0/default.jpg"/>
                 <opener>
           <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>
@@ -81,12 +79,18 @@
         <p>Appunto iersera <persName ref="#DLCL_CF_PC0906">Monsignor Ercolani</persName> mi fece istanza di bel nuovo per le polize di obbligazione, o per la restituzione di sedici paoli, da aversi dal <persName ref="#DLCL_CF_PC0986">Buonarrigo,</persName> per se, e per <persName ref="#DLCL_CF_PC1040">Monsignor Torregiani.</persName> Che però se presto verranno le cauzioni dell’obbligo, io uscirò di questo fastidio, avanti di lasciar questo paese.</p>
         <p>Può dirsi <orgName ref="#DLCL_CF_L0004">cotesta Libreria</orgName> sprovveduta delle <bibl type="print">Lettere familiari, o volgari</bibl> del <persName ref="#DLCL_CF_PC0141">Bembo,</persName> ch’è un corpo di quattro tometti, di due differenti edizioni, cioè del <persName ref="#DLCL_CF_PC0856">Sansovino,</persName> e di <persName ref="#DLCL_CF_PC1123">Gualtero Scotto.</persName> Ambedue vi starebbono bene, perché sono due cose diverse, massimamente nel primo Tomo. Io non ho che il primo e il 4.° tomo dello <bibl type="print">Scotto.</bibl> E nel corpo del <bibl type="print">Sansovino</bibl> mi mancano due carte dell’indice del primo. Senza dubbio i tometti dello <bibl type="print">Scotto</bibl> sono stampati in diversi anni.</p>
         <p>Avanti Capitolo non posso pensare a comprar libri: onde nulla ho luogo a risolvere intorno alle prefazioni del <persName ref="#DLCL_CF_PC0129">Mabillon.</persName></p>
-                <closer>
-          <salute>Per servire ad <rs type="person">un’erudito Signore,</rs> che si diletta di legare a suo uso qualche libro, mi avvisi subito che materia si adoperi per dare il color giallo alle carte, e per gli altri simili colori, e come si stemperino, se con fiele, o con altro §. Caramente l’abbraccio, e seco riverisco il <persName ref="#DLCL_CF_PC0730">Padre Don Angelo.</persName> DVPMR. <placeName ref="#DLCL_CF_L0004">Fabriano</placeName> 10. Aprile 1724.</salute>
+        
+        <p>[Per 12. paoli può darsi il <bibl type="print">Baldelli.</bibl> Non ho messe da far dire. Se più potrà cavarsi, se ne ricavi.]</p>
+
+        <p>Per servire ad <rs type="person">un’erudito Signore,</rs> che si diletta di legare a suo uso qualche libro, mi avvisi subito che materia si adoperi per dare il color giallo alle carte, e per gli altri simili colori, e come si stemperino, se con fiele, o con altro §.</p>
+        
+        <closer>
+          <salute>Caramente l’abbraccio, e seco riverisco il <persName ref="#DLCL_CF_PC0730">Padre Don Angelo.</persName></salute>
+          <salute>DVPMR.</salute>
+          <dateline><placeName ref="#DLCL_CF_L0004">Fabriano</placeName> <date when-iso="1724-04-10">10. Aprile 1724.</date></dateline>
           <salute>Cordialissimo Servitore Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>
-        <p>Nota sul margine interno [Per 12. paoli può darsi il <bibl type="print">Baldelli.</bibl> Non ho messe da far dire. Se più potrà cavarsi, se ne ricavi.]</p>
       </div>
     </body>
   </text>

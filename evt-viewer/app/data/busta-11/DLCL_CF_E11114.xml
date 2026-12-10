@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11114">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21657/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21657/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21658/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21659/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -9,7 +9,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (Foligno, 19 Giugno 1724)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Forlì, 19 Giugno 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -44,7 +44,7 @@
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
           <date when-iso="1724-06-19"/>
-          <placeName ref="#DLCL_CF_L0023" key="DLCL_CF_L0023">Foligno</placeName>
+          <placeName ref="#DLCL_CF_L0043" key="DLCL_CF_L0043">Forlì</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
@@ -81,8 +81,9 @@
         <p>Dal <persName ref="#DLCL_CF_PC0121">Padre Lettore Guiccioli</persName> sentirà nuove della spesa de’ libri di <placeName ref="#DLCL_CF_L0037">Francia,</placeName> che risolvo far tutta in una volta, e in uno sborso. Ella mi aiuti con l’esazioni del denaro del <bibl type="print">Petrarca,</bibl> e con proccurar l’esito di altri duplicati. Da questo <persName ref="#DLCL_CF_PC1127">Zanpiccoli</persName> sento vi sia da sperar poco, attesa la sua strettezza. Più tosto tenti appresso il <persName ref="#DLCL_CF_PC1126">Signor Conte Laderchi,</persName> il quale in <placeName ref="#DLCL_CF_L0005">Faenza</placeName> me ne parlò, presente il <persName ref="#DLCL_CF_PC0769">Signore Cavaliere dalla Torre</persName> che divotamente riverisco.</p>
         <p>Mi mandi con sollecitudine la <bibl type="manuscript">lista de’ libri</bibl> del <persName ref="#DLCL_CF_PC0034">Verat[ti].</persName> Ho sotto le unghie in camera la prima preda più afferrata, un libro <bibl type="manuscript">in pergamena in fogl. Manoscritto del sec. XIV., che contiene gli Evangelj delle Messe di tutto l’anno,</bibl> secondo il rito antichissimo di aver distinti i libri degli Evangelj, dell’<bibl type="manuscript">Epistole,</bibl> i Lezionarj, i Passionarj § e i due primi si porgevano rispettivamente da’ Vescovi a’ Diaconi, e Soddiaconi nell’ordinazione. All’<placeName>Avellana</placeName> un simile ne vidi dell’Epistole, che non potei avere, quando</p>
         <pb xml:id="DLCL_CF_E11114_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21659/full/800,/0/default.jpg"/>
+                <p>cavai gli altri preziosi pezzi. Sarà andato l’<bibl type="manuscript">Epistolario con le lettere del Delfino,</bibl> e altri libri migliori nelle mani di <persName ref="#DLCL_CF_PC0689">Monsignor Passionei</persName> per grazia del <persName ref="#DLCL_CF_PC0035">Padre Buti,</persName> che diede mano al saccheggio. Ho scritto a <placeName ref="#DLCL_CF_L0023">Foligno</placeName> per aver la lettera di <persName ref="#DLCL_CF_PC0013">Muratori.</persName> Dell’<rs type="person">Antagonista</rs> sentirà il risorgimento, e la gloria del <rs type="person">Padre Lettore</rs> suddetto. L’abbraccio caramente e resto.</p>
                 <closer>
-          <dateline>cavai gli altri preziosi pezzi. Sarà andato l’<bibl type="manuscript">Epistolario con le lettere del Delfino,</bibl> e altri libri migliori nelle mani di <persName ref="#DLCL_CF_PC0689">Monsignor Passionei</persName> per grazia del <persName ref="#DLCL_CF_PC0035">Padre Buti,</persName> che diede mano al saccheggio. Ho scritto a <placeName ref="#DLCL_CF_L0023">Foligno</placeName> per aver la lettera di <persName ref="#DLCL_CF_PC0013">Muratori.</persName> Dell’<rs type="person">Antagonista</rs> sentirà il risorgimento, e la gloria del <rs type="person">Padre Lettore</rs> suddetto. L’abbraccio caramente e resto. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-06-19">19. Giugno 1724.</date></dateline>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-06-19">19. Giugno 1724.</date></dateline>
           <salute>DVPMR</salute>
           <salute>Parz.mo Cordialissimo Servitore</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>

@@ -43,7 +43,7 @@
          <correspDesc>
             <correspAction type="sent">
                <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-               <date when-iso="1719-08-17"/>
+               <date when-iso="1719-08-18"/>
                <placeName ref="#DLCL_CF_L0004" key="DLCL_CF_L0004">Fabriano</placeName>
             </correspAction>
             <correspAction type="received">
@@ -101,7 +101,7 @@
             <closer>
                <salute>Frattanto caramente l’abbraccio.</salute>
                <salute>DVPMR.</salute>
-               <dateline><placeName ref="#DLCL_CF_L0004"></placeName> <date when-iso="1719-08-17">18 Agosto 1719</date></dateline>
+               <dateline><placeName ref="#DLCL_CF_L0004">Fabriano</placeName> <date when-iso="1719-08-18">18 Agosto 1719</date></dateline>
                <salute>Cordialissimo Servitore e Padre Affettuosissimo nel Signore</salute> 
                <signed><persName ref="#DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
             </closer>

@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11124">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21689/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21689/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21690/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21691/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21692/full/800,/0/default.jpg"/>
@@ -95,9 +95,10 @@
         <p>Quanto al <bibl type="print">Platelio,</bibl> manderò i due tometti, perché costì facciasi nel Tomo in foglio copia delle giunte, e annotazioni con carattere miglior del mio.</p>
         <p>Mi avvisi se i due tometti de’ <bibl type="print">Discorsi del Cardinale Orsini,</bibl> ora Santo Pontefice siano posti nella Libreria. Io ne ho due altri tomi, mandatimi dall’Autore.</p>
         <p>Ebbi l’involtino dal <persName ref="#DLCL_CF_PC0105">Padre Camerlengo Giorgini.</persName> De’ libri <persName ref="#DLCL_CF_PC0034">Veratti</persName> di ultimo acquisto scelga i duplicati, e mandi tutti gli altri. Ma di essi duplicati, che restano, si compiaccia trasmettermi una schietta lista, per mio governo.</p>
+                <p>Penso che una Scanzia basterà per quei, che rimangono. Si compiaccia far disfare l’altra migliore, e mandarla colle tavole, che ha da provveder <persName ref="#DLCL_CF_PC0029">Frate Ferdinando,</persName> e con le Casse. La carta è piena; e il caldo mi ammazza. L’abbraccio di tutto cuore; e senza fine mi confermo.</p>
                 <closer>
-          <salute>Penso che una Scanzia basterà per quei, che rimangono. Si compiaccia far disfare l’altra migliore, e mandarla colle tavole, che ha da provveder <persName ref="#DLCL_CF_PC0029">Frate Ferdinando,</persName> e con le Casse. La carta è piena; e il caldo mi ammazza. L’abbraccio di tutto cuore; e senza fine mi confermo.</salute>
-          <dateline>DVPMR. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-08-16">16. Agosto 1724.</date></dateline>
+          <salute>DVPMR.</salute>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-08-16">16. Agosto 1724.</date></dateline>
           <salute>Cordialissimo Servitore Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

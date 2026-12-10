@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11134">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21723/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21723/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21724/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21725/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21726/full/800,/0/default.jpg"/>
@@ -89,9 +89,10 @@
         <p>Al ritorno può mandarmi le <bibl type="print">Prose Fiorentine,</bibl> i <bibl type="print">Trimestri,</bibl> il <bibl type="print">Sant’Atanasio</bibl> rilegato, et si quid aliud. Essendovi luogo,</p>
         <pb xml:id="DLCL_CF_E11134_C2R_L" n="2 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21726/full/800,/0/default.jpg"/>
         <p>vi aggiunga il <bibl type="manuscript">Poema de Praelijs Tusciae Manoscritto antico,</bibl> e altri simili, o stampati non duplicati.</p>
+                <p>Nel 2.° tomo di <bibl type="print">Paracelso,</bibl> in fine vi mancano più carte, forse perché contengono i sigilli. Ma perché la libreria può tenere il libro intiero, ancora con tali sigilli, desidero poter compire il tomo. Ne accenni al <persName ref="#DLCL_CF_PC0873">Padre Calogerà</persName> il mio pensiero. Resto per fine abbracciandola caramente.</p>
                 <closer>
-          <salute>Nel 2.° tomo di <bibl type="print">Paracelso,</bibl> in fine vi mancano più carte, forse perché contengono i sigilli. Ma perché la libreria può tenere il libro intiero, ancora con tali sigilli, desidero poter compire il tomo. Ne accenni al <persName ref="#DLCL_CF_PC0873">Padre Calogerà</persName> il mio pensiero. Resto per fine abbracciandola caramente.</salute>
-          <dateline>DVPMR. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-10-24">24. Ottobre 1724.</date></dateline>
+          <salute>DVPMR.</salute>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-10-24">24. Ottobre 1724.</date></dateline>
           <salute>Cordialissimo Servitore Affezionatissimo Vero</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

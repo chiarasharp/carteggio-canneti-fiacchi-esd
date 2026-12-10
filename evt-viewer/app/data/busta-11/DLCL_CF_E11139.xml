@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11139">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21739/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21739/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21740/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21741/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -74,7 +74,7 @@
     <body>
       <div type="transcription">
         <pb xml:id="DLCL_CF_E11139_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21740/full/800,/0/default.jpg"/>
-                <opener>
+        <opener>
           <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>
         </opener>
         <p><placeName ref="#DLCL_CF_L0043">Forlì</placeName> 8. Dicembre 1724.</p>
@@ -85,9 +85,13 @@
         <p>Desidero notizia se tra’ duplicati vi son costì libri buoni, e quali, e distintamente di erudizione. E mi risponda subito.</p>
         <p>Quando sarà <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> in ordine per venire? Un cordialissimo saluto al <rs type="person" ref="#DLCL_CF_PC0007">Padre Predicatore</rs> e al <persName ref="#DLCL_CF_PC0676">Padre Lettore Grilli.</persName></p>
         <p>Il <rs type="person">Papa</rs> ha messo in uso per la sua persona il color paonazzo nell’avvento, e vuole usare il nero per le messe di Requiem quando prima si costumava nell’una e nell’altra occasione il colore rosso; così farà del verde, in cambio del quale il <rs type="person">Papa</rs> vestiva il bianco. Intorno a ciò è uscito un libro; e l’avrò. Anco il <persName ref="#DLCL_CF_PC0024">Rocca</persName> fece un’opuscolo sopra il verde solamente. L’abbraccio caramente, e resto.</p>
-        <p>DVPMR.</p>
-        <p>Alla <rs type="person">Donna</rs> faccia dare il suo dovere; e si noti a mio conto.</p>
-                <closer>
+        <closer>
+          <salute>DVPMR.</salute>
+        </closer>
+        <postscript>
+          <p>Alla <rs type="person">Donna</rs> faccia dare il suo dovere; e si noti a mio conto.</p>
+        </postscript>
+        <closer>
           <salute>Cordialissimo Servitore Vero Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

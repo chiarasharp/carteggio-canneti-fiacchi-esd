@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11130">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21710/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21710/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21711/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21712/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -86,8 +86,9 @@
         <pb xml:id="DLCL_CF_E11130_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21712/full/800,/0/default.jpg"/>
         <p>-piro intendere nuove.</p>
         <p>Mando l’<bibl type="print">Indice de’ libri proibiti,</bibl> da trasmettere a <placeName ref="#DLCL_CF_L0024">Venezia.</placeName> E le ricordo il frontispizio del <bibl type="print">Paruta,</bibl> che due anni àa io raccomandai al <persName ref="#DLCL_CF_PC0676">Padre Lettore Grilli.</persName></p>
+                <p>Non si scordi di prevenirmi con l’avviso, quando siano per venire i Signori, <rs type="person">Cavaliere de la Branca,</rs> e <rs type="person" ref="#DLCL_CF_PC1033">Conte Settecastelli,</rs> perché senza tal lume si troveranno in una casa piccola le cose all’oscuro. Resto abbracciandola caramente.</p>
                 <closer>
-          <dateline>Non si scordi di prevenirmi con l’avviso, quando siano per venire i Signori, <rs type="person">Cavaliere de la Branca,</rs> e <rs type="person" ref="#DLCL_CF_PC1033">Conte Settecastelli,</rs> perché senza tal lume si troveranno in una casa piccola le cose all’oscuro. Resto abbracciandola caramente. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-10-01">primo Ottobre 1724.</date></dateline>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-10-01">primo Ottobre 1724.</date></dateline>
           <salute>DVPMR</salute>
           <salute>Cordialissimo Servitore Vero Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>

@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11136">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21731/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21731/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21732/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21733/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -85,7 +85,8 @@
         <p>Dal <persName ref="#DLCL_CF_PC0784">Signor Conte Luigi</persName> riceverà <bibl type="manuscript">copia della memoria da’ nostri scritta sul Mombrizio di Firenze.</bibl> Più pesante è quella, che il <persName ref="#DLCL_CF_PC1041">Martene</persName> nel 3.° tomo della sua <bibl type="print">Collezione,</bibl> poco fà uscito dalle stampe , dà del prezzo del nostro <bibl type="manuscript">Delfino</bibl> Hinc tantus ille studiosorum virorum ardor eam (editionem) ubi se se praebet occasio, coemendi (rarissima enim est) ut nullo parcant auro, argentum vero plena manu disseminent, quo vel unum exemplar consequi valeant: ad eo ut nuper cum <placeName ref="#DLCL_CF_L0017">Parisijs</placeName> hastae unicum subijceretur, mille Gallicis libris in pubblica accetione venundatum sit; tametsi non omnes <bibl type="manuscript">Delphini</bibl> epistolas §</p>
         <p>Sia come si voglia, più del loro <bibl type="print">Mombrizio,</bibl> per la rarità io stimo il nostro <bibl type="print">Plinio,</bibl> e più il <bibl type="print">Lattanzio,</bibl> di cui non posso aver nuove; né giova dimandarne. Resto perciò.</p>
                 <closer>
-          <dateline>DVPMR. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-11-07">7. 9bre 1724.</date></dateline>
+          <salute>DVPMR.</salute>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-11-07">7. 9bre 1724.</date></dateline>
           <salute>Cordialissimo Servitore vero Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

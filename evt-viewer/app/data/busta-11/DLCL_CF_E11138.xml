@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11138">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21736/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21736/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21737/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21738/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -9,7 +9,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (...luogo, ...anno)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Forlì, 4 Dicembre 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -43,8 +43,8 @@
       <correspDesc>
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-          <date when-iso=""/>
-          <placeName ref="" key=""/>
+          <date when-iso="1724-12-04"/>
+          <placeName ref="#DLCL_CF_L0043" key="DLCL_CF_L0043">Forlì</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
@@ -76,8 +76,8 @@
         <pb xml:id="DLCL_CF_E11138_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21737/full/800,/0/default.jpg"/>
                 <opener>
           <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-12-04">4. xbre 1724.</date></dateline>
         </opener>
-        <p><placeName ref="#DLCL_CF_L0043">Forlì</placeName> 4. xbre 1724.</p>
         <p>Rendo cordiali grazie all’<rs type="person">autor</rs> del <bibl type="print">Calendario</bibl> per la copia, di cui accuso la ricevuta. Avviserò quanto prima di quante altre occorrerà quì provvedersi, perché poi Ella le mandi con opportuna occasione.</p>
         <p>L’evidenza dimostra agli occhi, quanto bravo sia <persName ref="#DLCL_CF_PC0313">Paolino</persName> nel mettere l’oro sulla carta pecora: altre volte ho veduta la tintura sua verde nelle stesse pergamene: onde è fuor di dubbio, che saprà egli accompagnare la legatura del primo tomo della <bibl type="print">Biblioteca Sicula.</bibl></p>
         <p>Per prima occasione le spedirò gli Autori, che trattano del <bibl type="print">Moto dell’Acque</bibl> in tre tomi, in 4.to ma vi mancano le Tavole V. VI. e VIII. da legarsi in fine del 2.° Tomo. Ho scritto a <placeName ref="#DLCL_CF_L0007">Bologna,</placeName> che si mandino a lei costà, a dirittura le dette tre Tavole. Si contenterà Ella di riceverle, come anco i tre tomi, e aspettare, che tutto sia arrivato, avanti di far mettere mano alla legatura.</p>

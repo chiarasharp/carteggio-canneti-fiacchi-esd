@@ -43,7 +43,7 @@
          <correspDesc>
             <correspAction type="sent">
                <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-               <date when-iso="2024-08-03"/>
+               <date when-iso="1715-08-03"/>
                <placeName ref="#DLCL_CF_L0028" key="DLCL_CF_L0028">Perugia</placeName>
             </correspAction>
             <correspAction type="received">

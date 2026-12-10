@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11105">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21624/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21624/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21625/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21626/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21627/full/800,/0/default.jpg"/>
@@ -9,7 +9,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (...luogo, ...anno)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Fabriano, 25 Febbraio 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -43,8 +43,8 @@
       <correspDesc>
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-          <date when-iso=""/>
-          <placeName ref="" key=""/>
+          <date when-iso="1724-02-25"/>
+          <placeName ref="#DLCL_CF_L0004" key="DLCL_CF_L0004">Fabriano</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
@@ -64,15 +64,33 @@
     </profileDesc>
     <revisionDesc status="created">
       <change when-iso="2025-11-26" who="#DLCL_CF_PS001">creato</change>
-         <change when-iso="2025-11-26" who="#DLCL_CF_PS001">aggiornamento IIIF da Unibo a CDC</change>
-   
-         <change when-iso="2026-03-17" who="#DLCL_CF_PS001">correzione paragrafi</change>
-  <change when-iso="2026-05-28" who="#DLCL_CF_PS001">aggiornamento IIIF</change>
-</revisionDesc>
+      <change when-iso="2025-11-26" who="#DLCL_CF_PS001">aggiornamento IIIF da Unibo a CDC</change>
+      <change when-iso="2026-03-17" who="#DLCL_CF_PS001">correzione paragrafi</change>
+      <change when-iso="2026-05-28" who="#DLCL_CF_PS001">aggiornamento IIIF</change>
+      <change when-iso="2026-12-10" who="#DLCL_CF_PS001">trascrizione</change>
+    </revisionDesc>
     </front>
     <body>
       <div type="transcription">
-         </div>
+        <pb xml:id="DLCL_CF_E11105_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21625/full/800,/0/default.jpg"/>
+        <opener>
+          <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>
+        </opener>
+        <p>Altro vetturale partì di qua martedì mattina per Pesaro, con altra cassa, diretta a Vostra Paternità, e raccomandata similmente a Padre Camerlengo Don Domenico Loricato Malagola, per la sollecita spedizione a Ravenna. Egli si querela del primo vetturale, che ancor non avea recata l’altra cassetta. Ho scoperto, che colui l’avea lasciata nella Dogana di Sinigaglia: ho fatte dappoi le mie parti, perché, senza veruno indugio maggiore passi a Pesaro, dove a quest’ora penso che sarà arrivata.</p>
+        <p>Nella seconda cassa più grande stanno le cartepecore numero 50 intorno alle quali ho scritto già abbastanza. I tre tomi del Lacerda sopra Virgilio. Ancor per questi ci siamo intesi. Il Leggendario antico, che potrà osservarsi se sia, come io credo, quel del nostro Malerbi. Esso è da esitarsi per quel prezzo, che se ne potrà ricavare. Monte Santo, del cui autore, B. Antonio Bertino Sanese, veggansi i Fasti degl’Intronati. Rarissimo è il libro; e bisogna rilegarlo, perché alcune carte staccate non periscano. Vi è pure un Seneca in foglio grande, che abbisogna di rilegatura, nel qual caso crederei ben fatto mettere in principio quel, che ora è dalla metà del volume fino al fine, e quel che ora è in principio, far che diventi la seconda metà del libro rilegato. Così riuscirà in fine l’indicazione del luogo della stampa, e dell’anno, dove per isbaglio mancano li quattro CCCC.</p>
+        <pb xml:id="DLCL_CF_E11105_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21626/full/800,/0/default.jpg"/>
+        <p>Un Messale Cisterciense Manoscritto in pergamena non compito. Sarà bene fermare il Calendario sul principio, non solo imperfetto, ma ancora scucito. Poi pure troverà alcuni pochi fogli scritti, da consegnarsi al Padre Lettore Guiccioli. Quadriregio, della prima edizione di Perugia legato in pelle di capra (si metta in Libreria, e vi resti applicato, e posto al Catalogo, insieme con l’altro esemplare dell’edizione di Venezia, ch’è l’ultima delle antiche stampe, ma questo 2° si rileghi). Difesa del Venerabile Cardinale Tommaso sciolta (da mandarsi al Reverendissimo Tassis) Cicerone De Amicitia, et de Senectute Manoscritto in membrana in 8. Laudi di Lionardo Giustiniano, in 8. edizione rara. Breviar. Camaldulens (mal ridotto, se in Libreria fosse per esser duplicato, si dia alle fiamme, come inutile). Psalterium Basilica Vaticana. Anthologia Graeca literis capitalibus impressa editio valde rara, praesertim quia integra: papua enim exemplaria, qui cumferuntur, epistola Io. Lascaris fere carentibus et indicatione loci, temporis, et Impressoris in fine, ea ideo perperam creduntur hacmet editione antiquiosa. Fusius hac de re Maittaire Annal. Typographicor. par l qui idcirco totam exscribit Lascaris epistolam, ut eam usui eruditorum restituat, postquam invidia, ac perfidia nonnullorum a plerisque exemplaribus eam surripuit, ac vix superesse passa est, cum tamen et ipsa mutila exemplaria obvia minime sint. Uno verbo, editio nostra longe praestat ea, quam suo in catalogo describit, laudatque eiusmodi merci[…]</p>
+        <pb xml:id="DLCL_CF_E11105_C2R_L" n="2 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21627/full/800,/0/default.jpg"/>
+        <p>collector Smith. Libelli duo: Cantorini vulgo appellantj. Se sono inutili, si sbandiscano da terra, e luogo. Breviar. Camaldulense Eremitarum Montis Corona, antiqu (se si trova modo di rivestirlo, vada a prender posto, rivestito che sia, tra i Rituali della Biblioteca) Iustin. et Flor., cum uberrimis, et perpetuis notis marginalibus. A caso è scappato dal considerabile numero de’ libri di Monte Abboldo consaputi. Ficin. de Immortalitate Animorum. Io. De Monte Regio Calendar. Lactant. Firmian. Ald. Corn. Tacit. Ald. due preziose edizioni. Ercole difensore di Ciro Spontoni, (da esitarsi, come duplicato) Missal. Antiqu. Plantin.</p>
+        <p>Questo è un incassamento, fatto in fretta, e senza la necessaria scelta. Vostra Paternità si compiaccia di tutti conservargli, i libri sopra notati che troverà nella cassa, a riserva di quelli, de’ quali si è altamente disposto. Penso che presto avrò un altro esemplare del Commento del Beni sopra il Tasso. Procuri trovarne il compratore. Dal Padre Lettore Collina avrà inteso, o può intendere il prezzo, che lo pagò. Se vi sarà occasione l’accompagnerò nella venuta con molti altri libri.</p>
+        <p>Annesso mando il frontespizio della Dissertazione, che si stampa. Lo faccia attaccar’ in luogo proprio in Bologna, ma che non si sappia venga da me. Oh che occhi grossi faranno Bottazzoni e Fra Orlando. Resto col solito cuore.</p>
+        <closer>
+          <salute>DVPMR</salute>
+          <dateline><placeName ref="#DLCL_CF_L0004">Fabriano</placeName> <date when-iso="1724-02-25">25 febbraio 1724</date></dateline>
+          <salute>Cordialissimo Servitore Affezionatissimo</salute>
+          <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
+        </closer>
+      </div>
     </body>
   </text>
 </TEI>

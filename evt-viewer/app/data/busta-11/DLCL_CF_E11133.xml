@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11133">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21720/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21720/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21721/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21722/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -85,9 +85,10 @@
         <p>Martedì si trattennero i <rs type="person">Pellegrini</rs> in <placeName ref="#DLCL_CF_L0094">Meldola,</placeName> dove erano giunti la sera precedente. Indi ripresero il cammino verso i Santuarj Toscani il mercoledì mattina. Fanno il viaggio con tempo freddo e sereno.</p>
         <p>Con vivo dispiacere intendo la malattia del povero <persName ref="#DLCL_CF_PC0676">Padre Lettore Grilli.</persName> Me lo saluti caramente e <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> non tralasci di tenermi sopra cotesta infermità continuamente avvisato, perché non si manchi d’impiegare le nostre deboli orazioni.</p>
         <p>Il <persName ref="#DLCL_CF_PC0174">Padre Folegatti</persName> manderà a cotesto <rs type="person">Padre Priore</rs> (che di cuore riverisco) due libri da trasmettermi. <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> li vegga, e poi dia mano alla spedizione per <placeName ref="#DLCL_CF_L0043">Forlì.</placeName></p>
+                <p>Mi consola l’intendere che sia gradita l’elezione del <persName ref="#DLCL_CF_PC0163">Reverendissimo Mastri.</persName> Senza dubbio io non sono stato con le mani alla cintola; e non vi starò per altro. In quanto a me, nulla desidero, nulla voglio. E per fine toto cordis affectu mi confermo.</p>
                 <closer>
-          <salute>Mi consola l’intendere che sia gradita l’elezione del <persName ref="#DLCL_CF_PC0163">Reverendissimo Mastri.</persName> Senza dubbio io non sono stato con le mani alla cintola; e non vi starò per altro. In quanto a me, nulla desidero, nulla voglio. E per fine toto cordis affectu mi confermo.</salute>
-          <dateline>DVPMR. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-10-15">15. Ottobre 1724.</date></dateline>
+          <salute>DVPMR.</salute>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-10-15">15. Ottobre 1724.</date></dateline>
           <salute>Cordialissimo Servitore Vero Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

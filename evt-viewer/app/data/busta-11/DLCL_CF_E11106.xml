@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11106">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21628/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21628/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21629/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21630/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -70,6 +70,7 @@
       <change when-iso="2026-05-26" who="#DLCL_CF_PS001">markup struttura</change>
   <change when-iso="2026-05-28" who="#DLCL_CF_PS001">aggiornamento IIIF</change>
   <change when-iso="2026-05-29" who="#DLCL_CF_PS001">aggiornamento struttura</change>
+  <change when-iso="2026-12-10" who="#DLCL_CF_PS001">lista di libri codificata come allegato (CDC n.106 bis)</change>
 </revisionDesc>
     </front>
     <body>
@@ -93,16 +94,6 @@
           <salute>Cordialissimo Servitore Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>
-        <p>[+ c. 1r]</p>
-        <p>Typis <persName ref="#DLCL_CF_PC0581">Aldi.</persName> in 8.vo</p>
-        <p><bibl type="print">Ciceronis Orationes,</bibl> cum correctionibus <persName ref="#DLCL_CF_PC1082">Pauli Manutij</persName> Pars 1.2.3., omnes impresse anno 1559. Vol. 3.</p>
-        <p><bibl type="print">Epistola ad Atticum,</bibl> cum correctionibus <persName ref="#DLCL_CF_PC1082">Pauli Manutij</persName> 1554.</p>
-        <p><bibl type="print">Rhetoricorum,</bibl> corrigente <persName ref="#DLCL_CF_PC1082">Paulo Manutio Aldi Filio</persName> 1554.</p>
-        <p><bibl type="print">De Oratore. Orator. De claris Oratoribus.</bibl> corrigente § utsup. 1554.</p>
-        <p><bibl type="print">De Officijs. Cato Maior.</bibl> § 1555.</p>
-        <p><bibl type="print">De Philosophia.</bibl> corrigente <persName ref="#DLCL_CF_PC1082">Paulo Manutio.</persName> 1552. Volum. 2.</p>
-        <p><bibl type="print">Epistola Familiares.</bibl> <persName ref="#DLCL_CF_PC1082">Pauli Manutij</persName> Adnotationes in margine. Eiusdem <persName ref="#DLCL_CF_PC1082">Manutij</persName> Scholia 1558.</p>
-        <p>In <bibl type="print">Epistolas Ciceronis ad Atticum</bibl> <persName ref="#DLCL_CF_PC1082">Pauli Manutij</persName> Commentarius 1547.</p>
       </div>
     </body>
   </text>

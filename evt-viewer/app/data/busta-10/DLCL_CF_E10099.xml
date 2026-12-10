@@ -43,7 +43,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-                    <date when-iso="1719-06-17"/>
+                    <date when-iso="1719-06-16"/>
                     <placeName ref="#DLCL_CF_L0004" key="DLCL_CF_L0004">Fabriano</placeName>
                 </correspAction>
                 <correspAction type="received">
@@ -108,7 +108,7 @@
                 <closer>
                     <salute>E caramente abbracciandola resto.</salute>
                     <salute>DVPMR.</salute>
-                    <dateline><placeName ref="#DLCL_CF_L0004">Fabriano</placeName> <date when-iso="1719-06-17">16 Giugno 1719</date></dateline>
+                    <dateline><placeName ref="#DLCL_CF_L0004">Fabriano</placeName> <date when-iso="1719-06-16">16 Giugno 1719</date></dateline>
                 </closer>
                 
                 <postscript>

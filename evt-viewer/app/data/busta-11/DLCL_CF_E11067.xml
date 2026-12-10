@@ -6,7 +6,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (Ravenna, 19 Marzo 1723)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Fabriano, 19 Marzo 1723)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -41,7 +41,7 @@
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
           <date when-iso="1723-03-19"/>
-          <placeName ref="#DLCL_CF_L0002" key="DLCL_CF_L0002">Ravenna</placeName>
+          <placeName ref="#DLCL_CF_L0004" key="DLCL_CF_L0004">Fabriano</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>

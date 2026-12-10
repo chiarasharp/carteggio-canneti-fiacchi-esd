@@ -76,7 +76,7 @@
         
         <closer>
           <salute>DV.P.Reverendissima</salute>
-          <dateline><placeName ref="#DLCL_CF_L0054">Parma</placeName> li <date when-iso="1723-03-17">10 marzo 1723</date></dateline>
+          <dateline><placeName ref="#DLCL_CF_L0054">Parma</placeName> li <date when-iso="1723-03-10">10 marzo 1723</date></dateline>
           <salute>Devotissimo e Affezionatissimo Servo Vostro</salute>
           <signed><persName ref="#DLCL_CF_PC0529">Vincenzo Piazza</persName></signed>
         </closer>

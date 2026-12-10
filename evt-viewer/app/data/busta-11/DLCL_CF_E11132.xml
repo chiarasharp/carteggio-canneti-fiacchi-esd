@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11132">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21716/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21716/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21717/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21718/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21719/full/800,/0/default.jpg"/>
@@ -89,8 +89,9 @@
         <pb xml:id="DLCL_CF_E11132_C2R_L" n="2 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21719/full/800,/0/default.jpg"/>
         <p>Le promisi avvisarla tosto che vi fosse nuovo avviso intorno alla persona del <rs type="person">Padre Mastri Seniore.</rs> Ora sciolgo la promessa, con significarle ch’egli è ottavo Abate Sopranumerario della professa nostra. Il breve si è quì avuto di buon’ora questa mattina. Egli ebbe i di lei favori in <placeName ref="#DLCL_CF_L0009">Cesena,</placeName> dove glieli trasmisi, dopo aver letta la copia. Sta la materia per farsi onore con un discorso nell’<orgName>Accademia de’ Concilj</orgName> poco fà eretta in <placeName ref="#DLCL_CF_L0003">Pesaro.</placeName> Il <persName ref="#DLCL_CF_PC1108">Padre Camerlengo Severo</persName> non ha tuttavia ricevute le corone da Bagno. Giunte che siano, la servirà puntualmente. Ben tornato il nostro <persName ref="#DLCL_CF_PC0676">Grillo.</persName> Gli raccomando il <bibl type="print">Paruta;</bibl> e tocca a lei esiggere.</p>
         <p>A momenti aspetto il <persName ref="#DLCL_CF_PC0174">Padre Folegatti</persName> nel di lui viaggio per <placeName ref="#DLCL_CF_L0107">Torino.</placeName> Ecco l’occasione per mandare l’<bibl type="print">Artemidoro.</bibl> Se Vostra Paternità non sà di certo ch’ei siasi per portare anco a <placeName ref="#DLCL_CF_L0002">Ravenna,</placeName> procuri di mandar quà il libro, o a <placeName ref="#DLCL_CF_L0005">Faenza,</placeName> perché gli sia colà consegnato. Si dia le mani attorno per pronta occasione.</p>
+                <p>Più d’una risposta è restata a lei nella penna. Glielo accenno, perché la scuota, e faccia uscir fuori quel, che ancor non è calato sulla carta. Il <persName ref="#DLCL_CF_PC0093">Padre Lettore Onestini</persName> mi avverte, che la tela è sua e costì ha da fermarsi, senza passare più in là. Finisco abbracciandola con tutto ‘l cuore.</p>
                 <closer>
-          <dateline>Più d’una risposta è restata a lei nella penna. Glielo accenno, perché la scuota, e faccia uscir fuori quel, che ancor non è calato sulla carta. Il <persName ref="#DLCL_CF_PC0093">Padre Lettore Onestini</persName> mi avverte, che la tela è sua e costì ha da fermarsi, senza passare più in là. Finisco abbracciandola con tutto ‘l cuore. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-10-09">9. Ottobre 1724.</date></dateline>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-10-09">9. Ottobre 1724.</date></dateline>
           <salute>DVPMR</salute>
           <salute>Cordialissimo Servitore Vero Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>

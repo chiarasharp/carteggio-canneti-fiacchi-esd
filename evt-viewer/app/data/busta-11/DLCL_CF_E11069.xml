@@ -6,7 +6,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (Fabriano, 2 Aprile 1723)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Fabriano, 29 Marzo 1723)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -40,7 +40,7 @@
       <correspDesc>
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-          <date when-iso="1723-04-02"/>
+          <date when-iso="1723-03-29"/>
           <placeName ref="#DLCL_CF_L0004" key="DLCL_CF_L0004">Fabriano</placeName>
         </correspAction>
         <correspAction type="received">
@@ -64,7 +64,8 @@
       <change when-iso="2025-11-26" who="#DLCL_CF_PS001">aggiornamento IIIF da Unibo a CDC</change>
       <change when-iso="2026-03-17" who="#DLCL_CF_PS001">correzione paragrafi</change>
       <change when-iso="2026-05-26" who="#DLCL_CF_PS001">trascrizione, markup struttura e entità</change>
-    </revisionDesc>
+      <change when-iso="2026-12-10" who="#DLCL_CF_PS001">separata la lettera 69 bis in DLCL_CF_E11069bis</change>
+</revisionDesc>
     </front>
     <body>
       <div type="transcription">
@@ -79,7 +80,8 @@
         </p>
         
         <closer>
-          <salute>DVPMR. <placeName ref="#DLCL_CF_L0004">Fabriano</placeName> 29. Marzo 1723.</salute>
+          <salute>DVPMR.</salute>
+          <dateline><placeName ref="#DLCL_CF_L0004">Fabriano</placeName> <date when-iso="1723-03-29">29. Marzo 1723.</date></dateline>
           <salute>Cordialissimo Servo Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

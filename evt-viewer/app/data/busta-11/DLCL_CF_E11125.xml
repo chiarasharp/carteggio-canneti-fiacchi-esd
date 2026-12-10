@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11125">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21693/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21693/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21694/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21695/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21696/full/800,/0/default.jpg"/>
@@ -9,7 +9,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (...luogo, ...anno)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Forlì, 1 Settembre 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -43,8 +43,8 @@
       <correspDesc>
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-          <date when-iso=""/>
-          <placeName ref="" key=""/>
+          <date when-iso="1724-09-01"/>
+          <placeName ref="#DLCL_CF_L0043" key="DLCL_CF_L0043">Forlì</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
@@ -74,7 +74,7 @@
     <body>
       <div type="transcription">
         <pb xml:id="DLCL_CF_E11125_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21694/full/800,/0/default.jpg"/>
-                <opener>
+        <opener>
           <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>
         </opener>
         <p>Ho inteso: mi conviene anco per un mese e più aspettare il contento di goder quì il <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Padre Don Mariangelo,</persName> e goder seco qualchè giorno di villeggiatura. Rassegnamoci al volere di Dio, consolandoci, che tutte le cose di questo mondo hanno il loro fine. Dopo il fine di tutte le cose create, vedremo le mirabili condotte della Provvidenza, la quale per vie, che talvolta a noi sembrano stranissime, e improprie, ci guida al termine, per cui siamo fatti.</p>
@@ -87,10 +87,15 @@
         <p>Una volta era tra nostri libri il primo Tomo delle <bibl type="print">Prose Fiorentine.</bibl> Non mi ricordo che ne sia stato, dappoiché io ne comprai anni sono la 2.a edizione, della quale poi mi sono disfatto. L’esemplare, che mando, della prima, così macchiato, com’è, mi costa sei paoli.</p>
         <pb xml:id="DLCL_CF_E11125_C2R_L" n="2 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21696/full/800,/0/default.jpg"/>
         <p>Esso si leghi, quando non sia tra nostri libri l’altra copia più pulita, che in tal caso desidero sia rilegata bene. E quando fosse già incassata, la rimanderò di qua. Ma dubito che andasse una volta in emmausse.</p>
-        <p>Domenica ricevei i favori del <persName ref="#DLCL_CF_PC0769">Signor Cavaliere dalla Torre,</persName> che fu in <placeName ref="#DLCL_CF_L0043">Forlì,</placeName> e venne a trovarmi col <persName ref="#DLCL_CF_PC0529">Signor Conte Lodovico Piazza.</persName> Se può Vostra Paternità sapere il giorno, che verrà il <persName ref="#DLCL_CF_PC0784">Signor Conte Luigi,</persName> insieme col <rs type="person">Signor Cavaliere de la Branca</rs> a lasciarsi qui servire, me lo avvisi in tempo. Mi voglia bene, come fà, e precisamente al Santo Altare, perché Iddio ci faccia trovare a star bene nel gaudio eterno. Di tutto il resto non ne faciamo verun minimo conto. Addio. L’abbraccio, e resto. <placeName ref="#DLCL_CF_L0043">Forlì</placeName> primo 7bre 1724.</p>
-        <p>DVPMR</p>
-        <p>Che si fà di quei 4. Trimestri?</p>
-                <closer>
+        <p>Domenica ricevei i favori del <persName ref="#DLCL_CF_PC0769">Signor Cavaliere dalla Torre,</persName> che fu in <placeName ref="#DLCL_CF_L0043">Forlì,</placeName> e venne a trovarmi col <persName ref="#DLCL_CF_PC0529">Signor Conte Lodovico Piazza.</persName> Se può Vostra Paternità sapere il giorno, che verrà il <persName ref="#DLCL_CF_PC0784">Signor Conte Luigi,</persName> insieme col <rs type="person">Signor Cavaliere de la Branca</rs> a lasciarsi qui servire, me lo avvisi in tempo. Mi voglia bene, come fà, e precisamente al Santo Altare, perché Iddio ci faccia trovare a star bene nel gaudio eterno. Di tutto il resto non ne faciamo verun minimo conto. Addio. L’abbraccio, e resto.</p>
+        <closer>
+          <dateline><placeName ref="#DLCL_CF_L0043">Forlì</placeName> <date when-iso="1724-09-01">primo 7bre 1724.</date></dateline>
+          <salute>DVPMR</salute>
+        </closer>
+        <postscript>
+          <p>Che si fà di quei 4. Trimestri?</p>
+        </postscript>
+        <closer>
           <salute>Cordialissimo Servitore Vero Affezionatissimo</salute>
           <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
         </closer>

@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11097">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21598/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21598/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21599/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21600/full/800,/0/default.jpg"/>
   </facsimile>
@@ -7,7 +7,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (Venezia, 24 Gennaio 1724)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Fabriano, 24 Gennaio 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -42,7 +42,7 @@
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
           <date when-iso="1724-01-24"/>
-          <placeName ref="#DLCL_CF_L0024" key="DLCL_CF_L0024">Venezia</placeName>
+          <placeName ref="#DLCL_CF_L0004" key="DLCL_CF_L0004">Fabriano</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>

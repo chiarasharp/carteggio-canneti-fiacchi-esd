@@ -1,0 +1,90 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11113bis">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21654/manifest">
+    <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21655/full/800,/0/default.jpg"/>
+    <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21656/full/800,/0/default.jpg"/>
+  </facsimile>
+  <text type="letter" xml:id="DLCL_CF_E11113bis">
+    <front>
+      <fileDesc>
+      <titleStmt>
+        <title xml:lang="it">Canneti a Fiacchi (Faenza, 14 Maggio 1724)</title>
+        <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>LUDI: Laboratorio di Documentazione e Informazione</publisher>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title type="main">Carteggio Canneti Fiacchi</title>
+        <title type="subseries" ref="#DLCL_CF_E11" key="DLCL_CF_E11">Busta 11</title>
+        <biblScope unit="letter">113 bis</biblScope>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country key="IT">Italia</country>
+            <settlement ref="#DLCL_CF_L0002" key="DLCL_CF_L0002">Ravenna</settlement>
+            <institution ref="#DLCL_CF_O0001" key="DLCL_CF_O0001">Istituzione Biblioteca Classense</institution>
+            <repository/>
+            <collection/>
+            <idno/>
+            <altIdentifier>
+              <idno/>
+            </altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <correspDesc>
+        <correspAction type="sent">
+          <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
+          <date when-iso="1724-05-14"/>
+          <placeName ref="#DLCL_CF_L0005" key="DLCL_CF_L0005">Faenza</placeName>
+        </correspAction>
+        <correspAction type="received">
+          <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
+        </correspAction>
+      </correspDesc>
+      <langUsage>
+        <language ident="it"/>
+      </langUsage>
+      <settingDesc>
+        <xi:include href="../../entities/places.xml"/>
+      </settingDesc>
+      <particDesc>
+        <xi:include href="../../entities/people/cited-people.xml"/>
+        <xi:include href="../../entities/people/staff.xml"/>
+        <xi:include href="../../entities/orgs.xml"/>
+      </particDesc>
+    </profileDesc>
+    <revisionDesc status="created">
+      <change when-iso="2025-11-26" who="#DLCL_CF_PS001">creato</change>
+      <change when-iso="2026-03-17" who="#DLCL_CF_PS001">correzione paragrafi</change>
+      <change when-iso="2026-05-26" who="#DLCL_CF_PS001">trascrizione</change>
+      <change when-iso="2026-05-26" who="#DLCL_CF_PS001">markup entità</change>
+      <change when-iso="2026-05-26" who="#DLCL_CF_PS001">markup struttura</change>
+      <change when-iso="2026-05-26" who="#DLCL_CF_PS001">aggiornamento teiHeader</change>
+      <change when-iso="2026-05-28" who="#DLCL_CF_PS001">aggiornamento IIIF</change>
+      <change when-iso="2026-12-10" who="#DLCL_CF_PS001">separata da DLCL_CF_E11113 (prima codificata nello stesso file)</change>
+    </revisionDesc>
+    </front>
+    <body>
+      <div type="transcription">
+        <pb xml:id="DLCL_CF_E11113bis_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21655/full/800,/0/default.jpg"/>
+        <opener><salute><persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Padre Don Mariangelo</persName> Amatissimo</salute>
+        </opener>
+        <p>Unitamente con questa, riceverà <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> il paio di guanti da regalare il <persName ref="#DLCL_CF_PC0885">Signor Onestini.</persName> Son de’ più fini, e della miglior usanza, che in oggi si costumi. Questo affare è finito, ma non così è compito, né sciolto l’altro del <persName ref="#DLCL_CF_PC0986">Buonarrigo,</persName> essendo io partito da <placeName ref="#DLCL_CF_L0004">Fabriano,</placeName> senza poter’ esiggere li sedici paoli anticipatamente pagati, per il 2.° Tomo del <bibl type="print">Tasso,</bibl> a nome de’ <persName ref="#DLCL_CF_PC0906">Monsignori Ercolani,</persName> e <persName ref="#DLCL_CF_PC1040">Torregiani.</persName> Vogliono la cauzione della Ricevuta del <rs type="person">Libraio;</rs> ed han tutta la ragione. Io non posso esiggerla, perché seco non ho trattato: e tocca a farmi avere dette cauzioni, a chi ha sborsato a colui il danaro. <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> badi efficacemente a farmi usar questa giustizia. Io son pronto ad impiegarvi l’autorità di un Cavaliere capace di far mortificare il <persName ref="#DLCL_CF_PC0986">Buonarrigo:</persName> ma è necessario che <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> mi scifri una volta come è andato il pagamento, e per mano di chi. Prescindendo dall’interesse, io ho troppo forte impegno di mandare a quei Prelati le ricevute, o di restituire loro, anzi di ricuperare io la moneta, e dichiarar’ essi sciolti da ogn’ impegno di quella sciagurata Società. Ma nell’impegno stesso mi trovo col <persName ref="#DLCL_CF_PC0015">Signor Pagliarini,</persName> il qual di più ha rimesso a me l’intiero pagamento delli 16. paoli. Sicché resta sopra le mie spalle egualmente il peso di soddisfare a tutti e tre colla cauzione della</p>
+        <pb xml:id="DLCL_CF_E11113bis_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21656/full/800,/0/default.jpg"/>
+        <p>Ricevuta. Stringa <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> il discorso sopra ciò col <rs type="person">Padre Priore</rs> e col <persName ref="#DLCL_CF_PC0873">Padre Calogierà,</persName> in maniera che si concluda. Resto confermandomi con tutto lo spirito.</p>
+        <closer><dateline><placeName ref="#DLCL_CF_L0005">Faenza</placeName> <date when-iso="1724-05-14">14. Maggio 1724.</date></dateline>
+        <salute>DVPMR</salute>
+        <salute>Parz.mo Cordialissimo Servitore</salute>
+        <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
+        </closer>
+      </div>
+    </body>
+  </text>
+</TEI>

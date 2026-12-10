@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11088">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21563/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21563/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21564/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21565/full/800,/0/default.jpg"/>
     <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/21567/full/800,/0/default.jpg"/>
@@ -70,7 +70,7 @@
     </front>
     <body>
       <div type="transcription">
-        <pb xml:id="DLCL_CF_E11088_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/20982/full/800,/0/default.jpg"/>
+        <pb xml:id="DLCL_CF_E11088_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21564/full/800,/0/default.jpg"/>
          
         <opener>
           <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>
@@ -78,7 +78,7 @@
         
         <p>Ho finito ora di scrivere al <persName ref="#DLCL_CF_PC0625">Padre M. Pugnetti,</persName> il quale stà aspettando da <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> la nota de’ duplicati. Mi dà speranza di mandarmi sotto gli occhi alcuni libri, ed ancora di venir quà in persona, ove più facilmente si potrebbe concordare qualche baratto. Se Ella subito manderà la lista, ciò potrebbe sollecitare. Ho genio al <persName ref="#DLCL_CF_PC1068">Vida</persName> in cartapecora magnificamente stampato, per essere mio paesano. Per questo pure desidero le <bibl type="print">Orazioni</bibl> del <persName ref="#DLCL_CF_PC1056">Faballi,</persName> e del <persName ref="#DLCL_CF_PC1067">Vezzioli,</persName> che vanno tra’ Cremonesi egualmente, per essere stati Maestri di Umanità in <placeName ref="#DLCL_CF_L0001">Cremona.</placeName> Non capisco come siavi costì chi ne faccia tanta stima. Per vincerla, io posso dare in baratto una copia, che ho quà delle <bibl type="print">Orazioni</bibl> del <persName ref="#DLCL_CF_PC1068">Vida,</persName> le quali <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> avrà comodo di mostrargli in cotesto altro esemplare stampato in carta turchina. Il <persName ref="#DLCL_CF_PC0095">Canonico Guidarelli</persName> stimava altissimamente quel libro, di cui io gli feci un dono di altra 3.a copia, e diceva non aver il mondo cosa euguale, né migliore dopo <bibl type="print">Cicerone.</bibl> Io lo manderò subito: e <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Vostra Paternità</rs> vi può aggiunger qualche altro libro, e (riuscendo il contratto) far rilegare l’altro diviso. Fiorivano tutti al tempo del <bibl type="print">Vida</bibl> medesimo, allorché <placeName ref="#DLCL_CF_L0001">Cremona</placeName> contò un prodigioso numero di Valentuomini nella prosa, e nel verso latino, e tanti che potè movere invidia ad altre maggiori Città.</p>
         
-        <pb xml:id="DLCL_CF_E11088_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/20982/full/800,/0/default.jpg"/>
+        <pb xml:id="DLCL_CF_E11088_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21565/full/800,/0/default.jpg"/>
         
         <p>Sabbato mattina si fece co’ <persName ref="#DLCL_CF_PC0906">Monsignor Ercolani</persName> un lungo discorso intorno a’ disegni. Subito fu riprovato il più grande, che porta le sei colonne in vet<gap reason="illegible"/>[…] Di quello del <persName ref="#DLCL_CF_PC0885">Signor Carlo</persName> disse che si conosceva esser <rs type="person">un Pittore,</rs> e mi [fa] lezione soprà la differenza del disegnar de’ Pittori, e degli Architetti concludendo esser propria di questi il fondare, di quelli l’ornare. Le eccezioni principali del bel Disegnino sono l’esser tisico nel corpo, per le colonne tirate troppo lunghe, e troppo tozzo nel coperchio, o cap<gap reason="illegible"/>[...] basso. Ha lodato il metter le colonne in angolo: onde portata quella maniera di collocar le colonne nel disegno più piccolo di <persName ref="#DLCL_CF_PC0613">Frate Giuseppe A[ntonio]</persName> vien questo preferito agli altri. Sopra tutto piace il grande arco in me<gap reason="illegible"/>[…].</p>
         

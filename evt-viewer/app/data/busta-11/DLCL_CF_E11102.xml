@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11102">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/21615/manifest">
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/21615/manifest">
     <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21616/full/800,/0/default.jpg"/>
     <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21617/full/800,/0/default.jpg"/>
     <graphic n="2r" url=""/>
@@ -9,7 +9,7 @@
     <front>
       <fileDesc>
       <titleStmt>
-        <title xml:lang="it">Canneti a Fiacchi (...luogo, ...anno)</title>
+        <title xml:lang="it">Canneti a Fiacchi (Fabriano, 14 Febbraio 1724)</title>
         <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
       </titleStmt>
       <publicationStmt>
@@ -43,8 +43,8 @@
       <correspDesc>
         <correspAction type="sent">
           <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-          <date when-iso=""/>
-          <placeName ref="" key=""/>
+          <date when-iso="1724-02-14"/>
+          <placeName ref="#DLCL_CF_L0003" key="DLCL_CF_L0003">Fabriano</placeName>
         </correspAction>
         <correspAction type="received">
           <persName ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Mariangelo Fiacchi</persName>
@@ -64,14 +64,31 @@
     </profileDesc>
     <revisionDesc status="created">
       <change when-iso="2025-11-26" who="#DLCL_CF_PS001">creato</change>
-    
       <change when-iso="2026-03-17" who="#DLCL_CF_PS001">correzione paragrafi</change>
-  <change when-iso="2026-05-28" who="#DLCL_CF_PS001">aggiornamento IIIF</change>
-</revisionDesc>
+      <change when-iso="2026-05-28" who="#DLCL_CF_PS001">aggiornamento IIIF</change>
+      <change when-iso="2026-12-10" who="#DLCL_CF_PS001">trascrizione</change>
+    </revisionDesc>
     </front>
     <body>
       <div type="transcription">
-         </div>
+        <pb xml:id="DLCL_CF_E11102_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21616/full/800,/0/default.jpg"/>
+        <opener>
+          <salute><rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs></salute>
+        </opener>
+        <p>Già io avea conosciuto per un Ciarlatano l’Albrizzi; ma il concetto mi si confermò, al vederlo collegato col Prete Dondi, e fatto Compastore dell’Accademia dell’Onore Letterario. Con tutto ciò mandai la notizia di Nocera, per farla girare ne’ foglietti, che per altro ognun sà non esser’ altro che un catalogo de’ libri, i quali vanno uscendo. Tutto quel di più, che vi si contiene, è quisquilia, e feccia miserabile. La Storia di Velletri è buona, come son’ ordinariamente simili Istorie particolari. Serve per chi ne fa radunanza; e in una libreria vi stan meglio che i Quaresimali, i Romanzi, e tante altre inutilissime inezie. È un tomo in quarto grande, e ben grosso. Un libraio l’altra sera me lo esibì per dieci paoli. Ha di buono, che cammina col lume de’ documenti antichi portandone non pochi per entro inseriti. Assolutamente non è cosa cattiva.</p>
+        <p>Del Cini mi era nota l’aggregazione tra Compastori, e so’ ch’ei se ne pregiava. Il nostro Grilli ride, e dice ricordarsi, che il guercio Protociarlatano, essendo una volta capitato in cotesta Libreria, volle il nome di lui, e del Padre Bibliotecario. Sicché a’ miei conti è facil cosa che ancora Vostra Paternità sia un de’ galantissimi compastori.</p>
+        <pb xml:id="DLCL_CF_E11102_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21617/full/800,/0/default.jpg"/>
+        <p>Nel Settembre del 1719 portatomi al Sacro Eremo vi trovai il Padre Don Orlando Maria, più del solito insalvatichito. Ho da poi inteso che co’ i nostri si mostri geloso, quando se gli chiedono notizie. È vecchio assai, e vede poco lume. Per questi motivi mi sono astenuto da interrompere con lettere la di lui quiete; ancorche io avessi data speranza al Reverendissimo Incognito di procurargli le notizie intorno al […]po dell’Epistole Manoscritte del Delfino. In verità non saprei a c[hi] far capo per averle; e me ne spiace.</p>
+        <p>Se con l’ordinario del dì 10 Vostra Paternità mi avesse mandato il Catalogo dello Smith, sarebbe esso giunto malamente concio dalla pioggia, com’è stata la di lei lettera, ch’era marza, per usar’ un gentil vocabolo di Ravenna. 
+         </p>
+        <closer>
+          <closer>L’abbraccio, e la riverisco caramente col nostro Padre Don Angelo.</closer>
+          <dateline>Fabriano 14 Febbraio 1724</dateline>
+          <salute>DVPMR</salute>
+          <salute>Cordialissimo Servitore Affezionatissimo</salute>
+          <signed><persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Don Pietro Canneti</persName></signed>
+        </closer>
+      </div>
     </body>
   </text>
 </TEI>
