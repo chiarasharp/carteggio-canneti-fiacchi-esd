@@ -1,7 +1,7 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="DLCL_CF_E11008">
-  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/20902/manifest">
-    <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21349/full/800,/0/default.jpg"/>
-    <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21350/full/800,/0/default.jpg"/>
+  <facsimile sameAs="https://www.cdc.classense.ra.it/iiif/2/20901/manifest">
+    <graphic n="1r" url="https://www.cdc.classense.ra.it/iiif/2/21345/full/800,/0/default.jpg"/>
+    <graphic n="1v" url="https://www.cdc.classense.ra.it/iiif/2/21346/full/800,/0/default.jpg"/>
   </facsimile>
   <text type="letter" xml:id="DLCL_CF_E11008">
     <front>
@@ -66,7 +66,7 @@
     </front>
     <body>
       <div type="transcription">
-        <pb xml:id="DLCL_CF_E11008_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21349/full/800,/0/default.jpg"/>
+        <pb xml:id="DLCL_CF_E11008_C1R_L" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/21345/full/800,/0/default.jpg"/>
         <opener>
           <salute>
             <rs type="person" ref="#DLCL_CF_PC0002" key="DLCL_CF_PC0002">Molto Reverendo Padre mio Signore Osservandissimo</rs>
@@ -125,7 +125,7 @@
           superfluo, ove manca il necessario.
         </p>
         
-        <pb xml:id="DLCL_CF_E11008_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21350/full/800,/0/default.jpg"/>
+        <pb xml:id="DLCL_CF_E11008_C1V_L" n="1 - Verso" facs="https://www.cdc.classense.ra.it/iiif/2/21346/full/800,/0/default.jpg"/>
         
         <p>
           Presi anco ultimamente le <bibl type="print">Rime</bibl> di <persName
